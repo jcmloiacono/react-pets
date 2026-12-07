@@ -1,70 +1,57 @@
-# Getting Started with Create React App
+# React Pets
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+[English](#english) | [Italiano](#italiano)
 
-## Available Scripts
+## English
 
-In the project directory, you can run:
+A small React application presenting pet-care content. The current version renders a sample article and an introduction to the Doguito pet blog using separate components and CSS stylesheets.
 
-### `npm start`
+### Technology and structure
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- React 18 and Create React App.
+- `src/pages/Home.jsx` — sample pet-care article.
+- `src/pages/Sobre.jsx` — introductory information about the blog.
+- `src/assets/css/` — shared and component styles.
+- `db.json` — example categories and posts; the current components do not load this file.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Run locally
 
-### `npm test`
+Install dependencies and start the development server:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+~~~sh
+npm ci
+npm start
+~~~
 
-### `npm run build`
+Open `http://localhost:3000/`. Use `npm run build` to create a production build.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Current state
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+This repository contains an early version with static content. React Router, Axios and JSON Server are listed as dependencies, but the current components do not implement routing or load the sample data. The default test in `src/App.test.js` still expects the original Create React App text and needs updating. Build and tests were not run during this documentation review.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Italiano
 
-### `npm run eject`
+Una piccola applicazione React dedicata ai contenuti sulla cura degli animali. La versione attuale mostra un articolo di esempio e una presentazione del blog Doguito, usando componenti separati e fogli di stile CSS.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Tecnologie e struttura
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- React 18 e Create React App.
+- `src/pages/Home.jsx` — articolo di esempio sulla cura degli animali.
+- `src/pages/Sobre.jsx` — presentazione del blog.
+- `src/assets/css/` — stili condivisi e per i componenti.
+- `db.json` — categorie e articoli di esempio; i componenti attuali non leggono questo file.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Avvio locale
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Installa le dipendenze e avvia il server di sviluppo:
 
-## Learn More
+~~~sh
+npm ci
+npm start
+~~~
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Apri `http://localhost:3000/`. Per creare una build di produzione usa `npm run build`.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Stato attuale
 
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Il repository contiene una versione iniziale con contenuti statici. React Router, Axios e JSON Server sono presenti tra le dipendenze, ma i componenti attuali non implementano il routing e non caricano i dati di esempio. Il test predefinito in `src/App.test.js` cerca ancora il testo originale di Create React App e deve essere aggiornato. Build e test non sono stati eseguiti durante questa revisione della documentazione.
